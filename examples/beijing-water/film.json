@@ -1,0 +1,380 @@
+{
+ "name": "北京人喝的水，从哪里来",
+ "aspect": "4:3",
+ "fps": 30,
+ "timings": "timings.json",
+ "tail": 1.5,
+ "imagery": "esri",
+ "maxzoom": 11,
+ "terrain": 2.2,
+ "hillshade": 0.4,
+ "credits": [
+  "渠线、水库、黄河 © OpenStreetMap"
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "center": [
+    111.58,
+    32.72
+   ],
+   "zoom": 9.2,
+   "pitch": 56,
+   "bearing": 30
+  },
+  {
+   "t": "s2",
+   "center": [
+    111.72,
+    32.86
+   ],
+   "zoom": 8.6,
+   "pitch": 50,
+   "bearing": 28
+  },
+  {
+   "t": "s2.end",
+   "center": [
+    113.7,
+    36.7
+   ],
+   "zoom": 6.0,
+   "pitch": 36,
+   "bearing": 8
+  },
+  {
+   "t": "s3.end",
+   "center": [
+    111.76,
+    32.72
+   ],
+   "zoom": 8.8,
+   "pitch": 55,
+   "bearing": 26
+  },
+  {
+   "t": "s4",
+   "follow": "canal",
+   "zoom": 8.8,
+   "pitch": 55,
+   "bearing": 26
+  },
+  {
+   "t": "s5.end",
+   "follow": "canal",
+   "zoom": 7.3,
+   "pitch": 50,
+   "bearing": 22
+  },
+  {
+   "t": "s7.end",
+   "follow": "canal",
+   "zoom": 7.6,
+   "pitch": 57,
+   "bearing": 20
+  },
+  {
+   "t": "s8.end",
+   "center": [
+    113.215,
+    34.885
+   ],
+   "zoom": 8.8,
+   "pitch": 55,
+   "bearing": 18
+  },
+  {
+   "t": "s11.end",
+   "center": [
+    113.205,
+    34.895
+   ],
+   "zoom": 9.25,
+   "pitch": 58,
+   "bearing": 18
+  },
+  {
+   "t": "s12.mid",
+   "follow": "canal",
+   "zoom": 7.0,
+   "pitch": 48,
+   "bearing": 20
+  },
+  {
+   "t": "s12.end+0.4",
+   "follow": "canal",
+   "zoom": 8.4,
+   "pitch": 54,
+   "bearing": 20
+  },
+  {
+   "t": "s13.end",
+   "center": [
+    116.3,
+    39.93
+   ],
+   "zoom": 9.05,
+   "pitch": 56,
+   "bearing": 18
+  },
+  {
+   "t": "end",
+   "center": [
+    116.3,
+    39.94
+   ],
+   "zoom": 9.25,
+   "pitch": 57,
+   "bearing": 17
+  }
+ ],
+ "routes": [
+  {
+   "id": "canal",
+   "file": "data/canal.geojson",
+   "draw": [
+    [
+     "s4",
+     0
+    ],
+    [
+     "s8.end",
+     "113.236,34.871"
+    ],
+    [
+     "s9.end",
+     "113.178,34.912"
+    ],
+    [
+     "s11.end",
+     0.395
+    ],
+    [
+     "s12.end+0.4",
+     1
+    ]
+   ],
+   "dashed": [
+    [
+     477.5,
+     484.0
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "ghost",
+   "file": "data/canal.geojson",
+   "color": "#ffffff",
+   "glow": "#9be7ff",
+   "width": 1.6,
+   "show": [
+    "s2+0.3",
+    "s3.end"
+   ]
+  },
+  {
+   "id": "yr",
+   "file": "data/yellow_river.geojson",
+   "color": "#ffe6b0",
+   "glow": "#e8b04a",
+   "width": 3.6,
+   "show": [
+    "s8+0.3",
+    "s11.end"
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "id": "djk",
+   "file": "data/danjiangkou.geojson",
+   "show": [
+    0.1,
+    "s3"
+   ],
+   "fillOpacity": 0.3
+  }
+ ],
+ "labels": [
+  {
+   "text": "丹江口水库",
+   "at": [
+    111.579,
+    32.736
+   ],
+   "show": [
+    "s1+0.3",
+    "s2.end"
+   ],
+   "side": "left"
+  },
+  {
+   "text": "北京",
+   "at": [
+    116.39,
+    39.91
+   ],
+   "show": [
+    "s2.mid",
+    "s3.mid"
+   ],
+   "side": "right"
+  },
+  {
+   "text": "南水北调中线",
+   "at": [
+    112.2,
+    33.06
+   ],
+   "show": [
+    "s4+0.7",
+    "s5.mid"
+   ],
+   "side": "top",
+   "dot": false
+  },
+  {
+   "text": "郑州",
+   "at": [
+    113.625,
+    34.747
+   ],
+   "show": [
+    "s8",
+    "s9.mid"
+   ],
+   "style": "small"
+  },
+  {
+   "text": "黄河",
+   "at": [
+    113.05,
+    34.925
+   ],
+   "show": [
+    "s8.mid",
+    "s10"
+   ],
+   "side": "left"
+  },
+  {
+   "text": "长江水",
+   "at": [
+    113.33,
+    34.86
+   ],
+   "show": [
+    "s11",
+    "s11.end"
+   ],
+   "side": "bottom",
+   "style": "small"
+  },
+  {
+   "text": "黄河水",
+   "at": [
+    113.06,
+    34.93
+   ],
+   "show": [
+    "s11+0.4",
+    "s11.end"
+   ],
+   "side": "top",
+   "style": "small"
+  },
+  {
+   "text": "北京",
+   "at": [
+    116.39,
+    39.91
+   ],
+   "show": [
+    "s13",
+    "end"
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "at": [
+    111.709,
+    32.6745
+   ],
+   "t": "s3.end-0.4",
+   "r": 110
+  },
+  {
+   "at": [
+    116.267,
+    39.98
+   ],
+   "t": "s12.end+0.4",
+   "r": 130
+  }
+ ],
+ "numbers": [
+  {
+   "value": 1276,
+   "unit": "公里",
+   "at": [
+    114.45,
+    37.0
+   ],
+   "offset": [
+    70,
+    0
+   ],
+   "align": "left",
+   "show": [
+    "s2.mid",
+    "s3.mid"
+   ],
+   "count": 0.7
+  }
+ ],
+ "texts": [
+  {
+   "html": "<b>3</b> 杯里 <b>2</b> 杯",
+   "pos": "top",
+   "show": [
+    "s1+0.8",
+    "s1.end+0.4"
+   ]
+  }
+ ],
+ "counters": [
+  {
+   "route": "canal",
+   "from": 1,
+   "to": 15,
+   "prefix": "第 ",
+   "unit": " 天",
+   "show": [
+    "s12",
+    "s13.end"
+   ],
+   "pos": "top"
+  }
+ ],
+ "svgs": [
+  {
+   "pos": "top",
+   "show": [
+    "s6",
+    "s7"
+   ],
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='640' height='270' viewBox='0 0 640 270' style='font-family:var(--heavy)'><rect width='640' height='270' rx='22' fill='rgba(6,16,28,0.62)'/><line x1='80' y1='86' x2='560' y2='86' stroke='rgba(255,255,255,0.45)' stroke-width='3' stroke-dasharray='10 9'/><path d='M80 86 C 240 100, 400 160, 560 196' stroke='#a8f0ff' stroke-width='8' fill='none' stroke-linecap='round'/><line x1='560' y1='96' x2='560' y2='178' stroke='#ffd27a' stroke-width='5'/><path d='M548 168 L560 190 L572 168 Z' fill='#ffd27a'/><circle cx='80' cy='86' r='11' fill='#fff'/><circle cx='560' cy='196' r='11' fill='#fff'/><text x='80' y='58' fill='#fff' font-size='32' text-anchor='middle'>丹江口</text><text x='560' y='246' fill='#fff' font-size='32' text-anchor='middle'>北京</text><text x='290' y='236' fill='#ffd27a' font-size='44' font-weight='800' text-anchor='middle'>高出将近 100 米</text></svg>"
+  },
+  {
+   "pos": "top",
+   "show": [
+    "s10",
+    "s10.end+0.4"
+   ],
+   "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='660' height='310' viewBox='0 0 660 310' style='font-family:var(--heavy)'><rect width='660' height='310' rx='22' fill='rgba(6,16,28,0.62)'/><path d='M40 78 Q 120 62 200 78 T 360 78 T 520 78 T 620 78 L 620 112 L 40 112 Z' fill='rgba(232,176,74,0.7)'/><text x='330' y='54' fill='#ffe6b0' font-size='30' text-anchor='middle'>黄河</text><rect x='40' y='112' width='580' height='140' fill='rgba(150,115,75,0.42)'/><circle cx='255' cy='190' r='44' fill='rgba(8,20,32,0.92)' stroke='#a8f0ff' stroke-width='6'/><circle cx='255' cy='190' r='30' fill='rgba(120,220,255,0.55)'/><circle cx='405' cy='190' r='44' fill='rgba(8,20,32,0.92)' stroke='#a8f0ff' stroke-width='6'/><circle cx='405' cy='190' r='30' fill='rgba(120,220,255,0.55)'/><text x='330' y='292' fill='#ffd27a' font-size='40' font-weight='800' text-anchor='middle'>每条 4250 米</text></svg>"
+  }
+ ]
+}

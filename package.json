@@ -1,0 +1,12 @@
+{
+  "name": "map-animation-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "让 AI 智能体用真卫星图做地图动画：配音对时间、镜头飞行、线路生长、地名和数字。",
+  "license": "MIT",
+  "dependencies": {
+    "maplibre-gl": "5.24.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}

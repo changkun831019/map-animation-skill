@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<!-- 地图动画引擎页面。render.mjs 用无头浏览器打开它，逐帧调用 window.seek(t) 再截图。 -->
+<link href="/node_modules/maplibre-gl/dist/maplibre-gl.css" rel="stylesheet">
+<script src="/node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100vw;height:100vh;overflow:hidden;background:#0b1016}
+#map{position:absolute;inset:0}
+.maplibregl-control-container{display:none!important}
+#ov{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 82% 78% at 50% 48%,rgba(0,0,0,0) 56%,rgba(0,0,0,.36) 100%)}
+.dot{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(8,18,28,.55),0 2px 8px rgba(0,0,0,.5)}
+.lab{position:absolute;left:0;top:0;white-space:nowrap;font-family:var(--medium);font-weight:600;color:#fff;letter-spacing:3px;line-height:1;
+  text-shadow:0 2px 3px rgba(0,0,0,.6),0 4px 18px rgba(0,0,0,.45)}
+.lab.small{font-size:34px}.lab.place{font-size:44px}.lab.big{font-size:64px;font-family:var(--heavy);font-weight:800}
+.drop{position:absolute;left:0;top:0;width:0;height:0}
+.drop .halo{position:absolute;left:-40px;top:-40px;width:80px;height:80px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,248,255,.95) 0,rgba(95,210,255,.5) 28%,rgba(60,170,255,0) 68%)}
+.drop .core{position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(150,235,255,.9)}
+.ring{position:absolute;left:0;top:0;border:3px solid rgba(175,240,255,.95);border-radius:50%}
+.num,.txt,.cnt{position:absolute;left:0;top:0;white-space:nowrap;display:flex;align-items:baseline;gap:12px}
+.num b,.txt b,.cnt b{font-family:var(--heavy);font-weight:800;color:#ffd27a;letter-spacing:1px;font-variant-numeric:tabular-nums;
+  text-shadow:0 0 22px rgba(255,190,90,.35),0 3px 6px rgba(0,0,0,.55)}
+.num b{font-size:92px;line-height:1}.num i{font-family:var(--heavy);font-weight:800;font-size:50px;font-style:normal;color:#fff;text-shadow:0 3px 6px rgba(0,0,0,.55)}
+.txt{font-family:var(--heavy);font-weight:800;color:#fff;font-size:68px;line-height:1.15;text-shadow:0 3px 8px rgba(0,0,0,.6),0 0 30px rgba(0,0,0,.35)}
+.txt b{font-size:1.35em}
+.cnt{font-family:var(--heavy);font-weight:800;color:#fff;font-size:54px;text-shadow:0 3px 8px rgba(0,0,0,.6)}
+.cnt b{font-size:1.4em}
+.svg{position:absolute;left:0;top:0}
+#sub{position:absolute;left:0;right:0;text-align:center;font-family:var(--medium);font-weight:600;color:#fff;font-size:58px;line-height:1.2;letter-spacing:2px;
+  text-shadow:0 0 4px #000,0 0 4px #000,0 3px 10px rgba(0,0,0,.8)}
+#attr{position:absolute;right:16px;bottom:10px;font:17px/1.2 var(--body);color:rgba(255,255,255,.62);text-shadow:0 1px 2px rgba(0,0,0,.7)}
+</style></head>
+<body><div id="map"></div><div id="vig"></div><div id="ov"></div><div id="sub"></div><div id="attr"></div>
+<script src="/engine/engine.js"></script>
+</body></html>
