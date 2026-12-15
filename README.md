@@ -90,4 +90,4 @@ cd ~/.claude/skills/map-animation && node scripts/setup.mjs
 
 ## 作者
 
-不正常老师。这期对应的视频是《三分钟教你用AI做卫星地图动画》，在抖音、B站、视频号、小红书、YouTube 搜「不正常老师」能看到这期视频。我送的其他 skill 和提示词都在[资料总目录](https://github.com/changkun831019)。
+不正常老师。这期对应的视频是《三分钟教你用AI做卫星地图动画》，在抖音、B站、视频号、小红书、YouTube 搜「不正常老师」能看到这期视频。我送的其他 skill 和提示词都在[资料总目录](https://github.com/changkun831019)。新的 skill 会先发在公众号「不正常老师」。

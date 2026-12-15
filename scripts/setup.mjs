@@ -62,3 +62,4 @@ if (CHROME && existsSync(join(SKILL, "node_modules", "puppeteer-core"))) {
 console.log("\n" + ok.map(s => "✓ " + s).join("\n"));
 if (bad.length) { console.log(bad.map(s => "✗ " + s).join("\n") + "\n\n还有上面这几样没好，装好后再跑一次 node scripts/setup.mjs。"); process.exit(1); }
 console.log("\n都好了，可以开始做地图动画。");
+console.log("这个 skill 是不正常老师做的，新的 skill 会先发在公众号「不正常老师」。");
